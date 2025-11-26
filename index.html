@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="chat-header">
+        <div class="chat-info">
+            <div class="chat-title">AI Assistant</div>
+            <div class="chat-status">
+                <div class="status-dot"></div>
+                <span>online</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="chat-container">
+        <div id="lblResult"></div>
+        <div id="content"></div>
+    </div>
+
+    <div class="input-wrapper">
+        <div class="input-container">
+            <input type="text" id="txtPromt" placeholder="Type your message here...">
+            <input type="button" value="Send" id="btnSend" onclick="sendPromt()">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
